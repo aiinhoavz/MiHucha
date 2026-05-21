@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_app"
+        android:scaleType="centerCrop" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/btnCerrar"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:text="×"
+                    android:textSize="32sp"
+                    android:textColor="#000000"
+                    android:gravity="center"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="NUEVA TRANSACCIÓN"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:letterSpacing="0.15"
+                    android:fontFamily="@font/poppins_bold" />
+
+                <TextView
+                    android:id="@+id/btnGuardar"
+                    android:layout_width="70dp"
+                    android:layout_height="40dp"
+                    android:text="Guardar"
+                    android:textColor="#000000"
+                    android:textSize="15sp"
+                    android:gravity="center"
+                    android:fontFamily="@font/poppins_regular" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutTipo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="34dp">
+
+                <TextView
+                    android:id="@+id/btnGasto"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="🛒 GASTO"
+                    android:textSize="13sp"
+                    android:textColor="#000000"
+                    android:gravity="center"
+                    android:fontFamily="@font/poppins_bold"
+                    android:background="@drawable/chip_white" />
+
+                <TextView
+                    android:id="@+id/btnIngreso"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="€ INGRESO"
+                    android:textSize="13sp"
+                    android:textColor="#4CAF50"
+                    android:gravity="center"
+                    android:fontFamily="@font/poppins_bold"
+                    android:background="@drawable/chip_pink"
+                    android:layout_marginStart="8dp" />
+
+                <TextView
+                    android:id="@+id/btnTransferencia"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="↔ TRANSF."
+                    android:textSize="12sp"
+                    android:textColor="#000000"
+                    android:gravity="center"
+                    android:fontFamily="@font/poppins_bold"
+                    android:background="@drawable/chip_white"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/editCantidad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="0,00 €"
+                android:textColor="#000000"
+                android:textSize="48sp"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:fontFamily="@font/poppins_regular"
+                android:inputType="numberDecimal"
+                android:layout_marginTop="28dp" />
+
+            <LinearLayout
+                android:id="@+id/layoutCategoria"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="30dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Categoría"
+                    android:textSize="18sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <TextView
+                    android:id="@+id/txtCategoria"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Salario  ›"
+                    android:textSize="17sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#22000000" />
+
+            <LinearLayout
+                android:id="@+id/layoutFecha"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Fecha"
+                    android:textSize="18sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <TextView
+                    android:id="@+id/txtFecha"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Elegir fecha  ›"
+                    android:textSize="17sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#22000000" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Repetición"
+                    android:textSize="18sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <TextView
+                    android:id="@+id/txtRepeticion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nunca ⌄"
+                    android:textSize="17sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/chipNunca"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Nunca"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:gravity="center"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp"
+                        android:background="@drawable/chip_pink"
+                        android:fontFamily="@font/poppins_regular" />
+
+                    <TextView
+                        android:id="@+id/chipDiario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Diario"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:gravity="center"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/chip_white"
+                        android:fontFamily="@font/poppins_regular" />
+
+                    <TextView
+                        android:id="@+id/chipSemanal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Semanal"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:gravity="center"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/chip_white"
+                        android:fontFamily="@font/poppins_regular" />
+
+                    <TextView
+                        android:id="@+id/chipMensual"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Mensual"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:gravity="center"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/chip_white"
+                        android:fontFamily="@font/poppins_regular" />
+
+                    <TextView
+                        android:id="@+id/chipAnual"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Anual"
+                        android:textSize="16sp"
+                        android:textColor="#000000"
+                        android:gravity="center"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/chip_white"
+                        android:fontFamily="@font/poppins_regular" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#22000000"
+                android:layout_marginTop="18dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Pagado"
+                    android:textSize="18sp"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/poppins_regular" />
+
+                <CheckBox
+                    android:id="@+id/checkPagado"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/editNotas"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Notas"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:textColorHint="#999999"
+                android:gravity="top"
+                android:background="@android:color/transparent"
+                android:fontFamily="@font/poppins_regular" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/bienvenidoFragment">
+
+    <!-- BIENVENIDO -->
+    <fragment
+        android:id="@+id/bienvenidoFragment"
+        android:name="com.example.mihucha.ui.BienvenidoFragment"
+        android:label="Bienvenido"
+        tools:layout="@layout/fragment_bienvenido">
+        <action
+            android:id="@+id/action_bienvenidoFragment_to_divisaFragment"
+            app:destination="@id/divisaFragment" />
+    </fragment>
+
+    <!-- DIVISA -->
+    <fragment
+        android:id="@+id/divisaFragment"
+        android:name="com.example.mihucha.ui.DivisaFragment"
+        android:label="Divisa" tools:layout="@layout/fragment_divisa">
+        <action
+            android:id="@+id/action_divisaFragment_to_authFragment"
+            app:destination="@id/authFragment" />
+    </fragment>
+
+    <!-- AUTH -->
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.example.mihucha.ui.AuthFragment"
+        android:label="Auth"
+        tools:layout="@layout/fragment_auth">
+        <action
+            android:id="@+id/action_authFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <!-- HOME -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.mihucha.ui.HomeFragment"
+        android:label="Home" tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_addTransactionFragment"
+            app:destination="@id/addTransactionFragment" />
+    </fragment>
+
+    <!-- ADD TRANSACTION -->
+    <fragment
+        android:id="@+id/addTransactionFragment"
+        android:name="com.example.mihucha.ui.AddTransactionFragment"
+        android:label="Nueva transacción"
+        tools:layout="@layout/fragment_add_transaction">
+        <action
+            android:id="@+id/action_addTransactionFragment_to_categoriaFragment"
+            app:destination="@id/categoriaFragment" />
+    </fragment>
+
+    <!-- CATEGORÍA -->
+    <fragment
+        android:id="@+id/categoriaFragment"
+        android:name="com.example.mihucha.ui.CategoriaFragment"
+        android:label="Categoría" tools:layout="@layout/fragment_categoria" />
+
+    <!-- TRANSACCIONES -->
+    <fragment
+        android:id="@+id/transaccionesFragment"
+        android:name="com.example.mihucha.ui.TransaccionesFragment"
+        android:label="Transacciones" tools:layout="@layout/fragment_transacciones" />
+
+    <!-- ANALISIS -->
+    <fragment
+        android:id="@+id/analisisFragment"
+        android:name="com.example.mihucha.ui.AnalisisFragment"
+        android:label="Analisis" tools:layout="@layout/fragment_analisis" />
+
+    <!-- AJUSTES -->
+    <fragment
+        android:id="@+id/ajustesFragment"
+        android:name="com.example.mihucha.ui.AjustesFragment"
+        android:label="Ajustes"
+        tools:layout="@layout/fragment_ajustes"/>
+
+    <!-- RECORDATORIOS -->
+    <fragment
+        android:id="@+id/recordatoriosFragment"
+        android:name="com.example.mihucha.ui.RecordatoriosFragment"
+        android:label="Recordatorios"
+        tools:layout="@layout/fragment_recordatorios" />
+
+
+</navigation>

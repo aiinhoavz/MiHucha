@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_app"
+        android:scaleType="centerCrop" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/txtSaludo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hola 👋"
+                android:textSize="22sp"
+                android:textColor="#2B2B2B"
+                android:fontFamily="@font/poppins_bold"
+                android:layout_marginTop="12dp"/>
+
+            <!-- CARDS RESUMEN -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="20dp"
+                android:weightSum="3">
+
+                <!-- SALDO -->
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/card_white"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_marginEnd="8dp"
+                    android:elevation="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Saldo"
+                        android:textSize="13sp"
+                        android:textColor="#888888"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <TextView
+                        android:id="@+id/txtSaldo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="0,00 €"
+                        android:textSize="18sp"
+                        android:textColor="#2B2B2B"
+                        android:fontFamily="@font/poppins_bold"
+                        android:layout_marginTop="6dp"
+                        android:maxLines="2"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="10sp"
+                        android:autoSizeMaxTextSize="18sp"/>
+                </LinearLayout>
+
+                <!-- INGRESOS -->
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/card_white"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_marginEnd="8dp"
+                    android:elevation="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingresos"
+                        android:textSize="13sp"
+                        android:textColor="#888888"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <TextView
+                        android:id="@+id/txtIngresos"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="0,00 €"
+                        android:textSize="18sp"
+                        android:textColor="#4CAF50"
+                        android:fontFamily="@font/poppins_bold"
+                        android:layout_marginTop="6dp"
+                        android:maxLines="2"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="10sp"
+                        android:autoSizeMaxTextSize="18sp"/>
+                </LinearLayout>
+
+                <!-- GASTOS -->
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/card_white"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:elevation="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Gastos"
+                        android:textSize="13sp"
+                        android:textColor="#888888"
+                        android:fontFamily="@font/poppins_regular"/>
+
+                    <TextView
+                        android:id="@+id/txtGastos"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="0,00 €"
+                        android:textSize="18sp"
+                        android:textColor="#E96A9A"
+                        android:fontFamily="@font/poppins_bold"
+                        android:layout_marginTop="6dp"
+                        android:maxLines="2"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="10sp"
+                        android:autoSizeMaxTextSize="18sp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- TITULO -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Últimas transacciones"
+                android:textSize="17sp"
+                android:textColor="#2B2B2B"
+                android:fontFamily="@font/poppins_bold"
+                android:layout_marginTop="28dp"/>
+
+            <TextView
+                android:id="@+id/btnVerTodas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ver todas"
+                android:textSize="14sp"
+                android:textColor="#E96A9A"
+                android:fontFamily="@font/poppins_bold"
+                android:layout_gravity="end"
+                android:layout_marginTop="-20dp" />
+
+            <!-- GRAFICO -->
+
+            <com.github.mikephil.charting.charts.PieChart
+                android:id="@+id/pieChart"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:layout_marginTop="18dp"/>
+
+            <!-- TEXTO VACIO -->
+
+            <TextView
+                android:id="@+id/txtSinTransacciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Todavía no tienes transacciones"
+                android:textSize="15sp"
+                android:textColor="#777777"
+                android:gravity="center"
+                android:fontFamily="@font/poppins_regular"
+                android:layout_marginTop="30dp"/>
+
+            <!-- LISTA -->
+
+            <LinearLayout
+                android:id="@+id/layoutListaTransacciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- BOTON ADD -->
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_add"
+        android:tint="#FFFFFF"
+        app:backgroundTint="#E96A9A"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="24dp"
+        android:elevation="10dp"/>
+
+</FrameLayout>

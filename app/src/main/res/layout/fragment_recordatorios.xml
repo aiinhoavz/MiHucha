@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_app"
+        android:scaleType="centerCrop"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recordatorios ⏰"
+            android:textSize="26sp"
+            android:textColor="#2B2B2B"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/txtSinRecordatorios"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No tienes recordatorios todavía 🩷"
+            android:textSize="15sp"
+            android:textColor="#888888"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="18dp"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="24dp">
+
+            <LinearLayout
+                android:id="@+id/layoutListaRecordatorios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/btnNuevoRecordatorio"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="➕ Nuevo recordatorio"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:fontFamily="@font/poppins_bold"
+            android:background="@drawable/btn_pink"/>
+
+    </LinearLayout>
+
+</FrameLayout>

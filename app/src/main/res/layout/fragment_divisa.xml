@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fondo_app"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:id="@+id/txtTituloDivisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elige tu divisa"
+            android:textColor="#2B2B2B"
+            android:textSize="34sp"
+            android:gravity="center"
+            android:fontFamily="@font/dancing_script"
+            android:layout_marginTop="50dp" />
+
+        <TextView
+            android:id="@+id/txtSubtituloDivisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona la moneda que usarás para controlar tus ingresos y gastos"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="4dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutBuscar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="#E96A9A"
+            app:boxCornerRadiusTopStart="18dp"
+            app:boxCornerRadiusTopEnd="18dp"
+            app:boxCornerRadiusBottomStart="18dp"
+            app:boxCornerRadiusBottomEnd="18dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editBuscar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Buscar"
+                android:textColor="#2B2B2B"
+                android:textColorHint="#999999"
+                android:fontFamily="@font/poppins_regular"
+                android:drawableStart="@android:drawable/ic_menu_search"
+                android:drawablePadding="10dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="18dp">
+
+            <RadioGroup
+                android:id="@+id/grupoDivisas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/radioEuro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Euro      EUR"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:checked="true"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioDolar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dólar estadounidense      USD"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioLibra"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Libra esterlina      GBP"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioYen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Yen japonés      JPY"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioPesoArg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Peso argentino      ARS"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioReal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Real brasileño      BRL"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioPesoMex"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Peso mexicano      MXN"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioFrancoSuizo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Franco suizo      CHF"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioDolarCanadiense"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dólar canadiense      CAD"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioDolarAustraliano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dólar australiano      AUD"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioYuan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Yuan chino      CNY"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioPesoColombiano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Peso colombiano      COP"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioPesoChileno"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Peso chileno      CLP"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioSolPeruano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sol peruano      PEN"
+                    android:textSize="16sp"
+                    android:textColor="#2B2B2B"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp" />
+
+            </RadioGroup>
+
+        </ScrollView>
+
+        <Button
+            android:id="@+id/btnSiguiente"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Siguiente"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:fontFamily="@font/poppins_bold"
+            android:background="@drawable/btn_pink"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</FrameLayout>

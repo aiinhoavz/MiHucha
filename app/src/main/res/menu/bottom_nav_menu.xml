@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/analisisFragment"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Análisis" />
+
+    <item
+        android:id="@+id/transaccionesFragment"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Movimientos" />
+
+    <item
+        android:id="@+id/ajustesFragment"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Ajustes" />
+
+    <item
+        android:id="@+id/recordatoriosFragment"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Avisos" />
+
+</menu>

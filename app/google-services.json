@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "248568795986",
+    "firebase_url": "https://tgfmihucha-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "tgfmihucha",
+    "storage_bucket": "tgfmihucha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248568795986:android:1e52d63df9de080e8a208b",
+        "android_client_info": {
+          "package_name": "com.example.mihucha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDibPPMHH-VTL9-EgWmp-R0xEZdhWcCEZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
